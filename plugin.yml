@@ -1,0 +1,15 @@
+name: ProMiniMap
+version: 1.0.0
+main: com.prominimap.ProMiniMapPlugin
+api-version: '1.21'
+description: Live Minimap, Big World Map, Player Names & Waypoints for Paper
+
+commands:
+  map:
+    description: Toggle minimap, big map mode, and zoom level
+    usage: /map [big|mini|off|zoom 1|2|4|8]
+    aliases: [minimap]
+  wp:
+    description: Manage personal and global waypoints
+    usage: /wp [add|remove|list]
+    aliases: [waypoint, waypoints]
